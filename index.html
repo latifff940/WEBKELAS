@@ -1,563 +1,354 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-tema="gelap">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XI DKV 2 | SMK Negeri 3 Kuningan</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #3b82f6;
-            --secondary: #10b981;
-            --accent: #f59e0b;
-            --dark: #1e293b;
-            --light: #f8fafc;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            background-color: #f9fafb;
-        }
-
-        .hero-gradient {
-            background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
-        }
-
-        .card-hover:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-
-        @keyframes float {
-            0%, 100% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-10px);
-            }
-        }
-
-        .floating {
-            animation: float 3s ease-in-out infinite;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XII DKV 2 | SMK Negeri 3 Kuningan</title>
+  <meta name="theme-color" content="#140b02">
+  <link rel="icon" href="assets/logo/ikon.png">
+  <script>try { document.documentElement.dataset.tema = localStorage.getItem('tema') || 'gelap'; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preload" as="image" href="assets/web/hero-kelas.webp">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="bg-white shadow-sm fixed w-full z-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <div class="h-8 w-8 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold" style="background-image: url('assets/logo.jpg'); background-size: cover; background-position: center;"></div>
-                        <span class="ml-2 text-xl font-bold text-gray-900">XI DKV 2</span>
-                    </div>
-                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
-                        <a href="#" class="border-blue-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Beranda</a>
-                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Jadwal</a>
-                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Galeri</a>
-                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Pengumuman</a>
-                    </div>
-                </div>
-                <div class="hidden sm:ml-6 sm:flex sm:items-center">
-                <div class="-mr-2 flex items-center sm:hidden">
-                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500">
-                        <span class="sr-only">Buka menu</span>
-                        <i class="fas fa-bars"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
 
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden sm:hidden bg-white">
-            <div class="pt-2 pb-3 space-y-1">
-                <a href="#" class="bg-blue-50 border-blue-500 text-blue-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Beranda</a>
-                <a href="index2.html" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Jadwal</a>
-                <a href="#" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Galeri</a>
-                <a href="#" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Pengumuman</a>
-                <button class="w-full text-left pl-3 pr-4 py-2 border-t border-gray-200 text-base font-medium text-blue-600 hover:text-blue-800 hover:bg-blue-50">Masuk</button>
-            </div>
-        </div>
-    </nav>
+  <!-- Navigasi -->
+  <nav class="nav" aria-label="Menu utama">
+    <div class="wadah">
+      <a class="merek" href="#beranda"><img src="assets/logo/xii-dkv-2-ringkas.webp" alt="XII DKV 2" width="620" height="128"></a>
+      <div class="nav-link" id="menu">
+        <a href="#beranda" aria-current="page">Beranda</a>
+        <a href="jadwal.html">Jadwal</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="#pengumuman">Pengumuman</a>
+      </div>
+      <form class="cari" action="index.html" role="search">
+        <input type="search" name="cari" placeholder="Cari info kelas" aria-label="Cari info kelas" autocomplete="off">
+        <button aria-label="Cari"><i class="fas fa-magnifying-glass"></i></button>
+        <div class="hasil" hidden></div>
+      </form>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i class="fas fa-sliders"></i></button>
+    </div>
+  </nav>
+  <button class="tema-btn" aria-label="Ganti mode warna"></button>
 
-    <!-- Hero Section -->
-    <section class="hero-gradient pt-32 pb-20 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto relative">
-            <div class="text-center relative z-10">
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight">
-                    Selamat Datang di Kelas XI DKV 2
-                </h1>
-                <p class="mt-6 max-w-3xl mx-auto text-xl text-blue-100">
-                    Kelas XI Desain Komunikasi Visual Angkatan 2024/2025 | SMK Negeri 3 Kuningan
-                </p>
-                <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-                <button class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10">
-                    Info Kelas
-                </button>
-                <a href="jadwal.html" class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-500 bg-opacity-60 hover:bg-opacity-70 md:py-4 md:text-lg md:px-10">
-                    Jadwal Pelajaran
-                </a>
-            </div>
-            <div class="mt-16 max-w-5xl mx-auto">
-                <div class="relative">
-                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl blur"></div>
-                    <div class="relative bg-white rounded-xl shadow-xl overflow-hidden">
-                        <img src="assets/Memories.jpg" alt="Siswa kelas XI-DKV 2 sedang belajar desain grafis di ruang kelas dengan komputer" class="w-full h-auto">
-                    </div>
-                </div>
-            </div>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="beranda">
+      <img class="hero-foto" src="assets/web/hero-kelas.webp" width="1470" height="712" alt="Foto bersama siswa kelas XII DKV 2 berseragam biru di studio">
+      <div class="wadah">
+        <div class="hero-isi">
+          <p class="sapa" aria-hidden="true">Selamat Datang di Kelas</p>
+          <h1>
+            <span class="sr">Selamat Datang di Kelas XII DKV 2</span>
+            <img class="judul" src="assets/logo/xii-dkv-2.webp" alt="" width="1549" height="512">
+          </h1>
+          <ul class="meta">
+            <li><i class="fas fa-pen-nib" aria-hidden="true"></i></li>
+            <li>Angkatan 2024/2025</li>
+            <li>SMK Negeri 3 Kuningan</li>
+          </ul>
+          <div class="hero-aksi">
+            <a class="tombol" href="#info">Info Kelas</a>
+            <a class="tombol garis" href="jadwal.html">Jadwal Pelajaran</a>
+            <a class="hero-panah" href="galeri.html" aria-label="Buka galeri foto" title="Buka galeri foto"><i class="fas fa-arrow-right"></i></a>
+          </div>
         </div>
+      </div>
     </section>
+    <div class="laser"></div>
 
-    <!-- Class Info -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center">
-                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Informasi Kelas
-                </h2>
-                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
-                    Profil kelas dan informasi penting untuk siswa XI DKV 2
-                </p>
-            </div>
-
-            <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-                <!-- Class Structure -->
-                <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-center justify-center w-12 h-12 rounded-md bg-blue-100 text-blue-600">
-                            <i class="fas fa-users text-xl"></i>
-                        </div>
-                        <h3 class="mt-4 text-xl font-semibold text-gray-900">Struktur Kelas</h3>
-                        <div class="mt-6 space-y-4">
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Ketua Kelas:</span>
-                                <span class="font-medium">Latif Iskandar</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Wakil Ketua:</span>
-                                <span class="font-medium">Fahri Ahmad Maulana</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Bendahara 1:</span>
-                                <span class="font-medium">Rosdiana</span>
-                            </div>
-                             <div class="flex justify-between">
-                                <span class="text-gray-600">Bendahara 2:</span>
-                                <span class="font-medium">Elmira Khaerunnisa</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Sekretaris 1:</span>
-                                <span class="font-medium">M. Agung Laksana</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Sekretaris 2:</span>
-                                <span class="font-medium">Rayna Aurelya</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Class Schedule -->
-                <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-center justify-center w-12 h-12 rounded-md bg-green-100 text-green-600">
-                            <i class="fas fa-calendar-alt text-xl"></i>
-                        </div>
-                        <h3 class="mt-4 text-xl font-semibold text-gray-900">Jadwal Rutin</h3>
-                        <div class="mt-6 space-y-4">
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Masuk Sekolah:</span>
-                                <span class="font-medium">Pukul 06.30 WIB </span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Piket Kelas:</span>
-                                <span class="font-medium">Senin - Jumat</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Pelajaran Olahraga:</span>
-                                <span class="font-medium">Kamis</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Pelajaran DKV/Jurusan:</span>
-                                <span class="font-medium">Senin & Rabu</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Class Teachers -->
-                <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-center justify-center w-12 h-12 rounded-md bg-purple-100 text-purple-600">
-                            <i class="fas fa-chalkboard-teacher text-xl"></i>
-                        </div>
-                        <h3 class="mt-4 text-xl font-semibold text-gray-900">Guru Pengajar</h3>
-                        <div class="mt-6 space-y-4">
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Wali Kelas:</span>
-                                <span class="font-medium">Dadi Nurhayadi, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">KK-DKV:</span>
-                                <span class="font-medium">Hendra, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Matematika:</span>
-                                <span class="font-medium">Dadi Nurhayadi, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Bahasa Inggris:</span>
-                                <span class="font-medium">Dany Yusuf.R, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">PKDK:</span>
-                                <span class="font-medium">Hendra, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Sejarah:</span>
-                                <span class="font-medium">Kurniasih, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">PPKN:</span>
-                                <span class="font-medium">Sri Sulasari, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Bahasa Indonesia:</span>
-                                <span class="font-medium">Dulhalim, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">Bahasa Sunda:</span>
-                                <span class="font-medium">Iqbal Kurniawan, S.Pd.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">PABP:</span>
-                                <span class="font-medium">Yuyu Yuningsih, S.Pd.I.</span>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-gray-600">PJOK:</span>
-                                <span class="font-medium">H. Yani Rahmayani, S.Pd.</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <div class="isi-utama">
+      <!-- Informasi kelas -->
+      <section class="bagian" id="info">
+        <div class="wadah">
+          <div class="pembuka">
+            <h2>Informasi Kelas</h2>
+            <p>Profil kelas dan informasi penting untuk siswa XII DKV 2</p>
+          </div>
+          <div class="label-baris">
+            <h3 class="label">Struktur Kelas</h3>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            <span></span>
+            <div class="titik"></div>
+          </div>
         </div>
+
+        <!-- Untuk memakai foto asli: ganti <b>LI</b> menjadi <img src="assets/namafoto.jpg" alt=""> -->
+        <div class="geser-bungkus">
+          <button class="geser-btn kiri" aria-label="Geser ke kiri"><i class="fas fa-chevron-left"></i></button>
+          <div class="geser" tabindex="0" role="group" aria-label="Struktur kelas">
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">LI</b></div>
+            <h4>Latif Iskandar</h4>
+            <p>Ketua Kelas</p>
+          </article>
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">FA</b></div>
+            <h4>Fahri Ahmad Maulana</h4>
+            <p>Wakil Ketua</p>
+          </article>
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">R</b></div>
+            <h4>Rosdiana</h4>
+            <p>Bendahara 1</p>
+          </article>
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">EK</b></div>
+            <h4>Elmira Khairunnisa</h4>
+            <p>Bendahara 2</p>
+          </article>
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">AL</b></div>
+            <h4>M. Agung Laksana</h4>
+            <p>Sekretaris 1</p>
+          </article>
+          <article class="orang" data-cari="Struktur Kelas">
+            <div class="foto"><b aria-hidden="true">RA</b></div>
+            <h4>Rayna Aurelya</h4>
+            <p>Sekretaris 2</p>
+          </article>
+          </div>
+          <button class="geser-btn kanan" aria-label="Geser ke kanan"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <!-- Anggota kelas. Tambah anggota = salin satu <li>. -->
+        <div class="wadah anggota-bungkus">
+          <div class="label-baris">
+            <h3 class="label">Anggota Kelas</h3>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            <span></span>
+            <p>35 siswa</p>
+          </div>
+          <div class="panel">
+            <ol class="anggota" id="anggota">
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/_araadra" target="_blank" rel="noopener"><b>01</b><span><strong>Aira Darmawanti</strong><small>@_araadra</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/aaldiinaasiirr" target="_blank" rel="noopener"><b>02</b><span><strong>Aldi Nasir Ahmad</strong><small>@aaldiinaasiirr</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/nisaqnss" target="_blank" rel="noopener"><b>03</b><span><strong>Annisa Tatmainul Qulub</strong><small>@nisaqnss</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/ardiii.lan" target="_blank" rel="noopener"><b>04</b><span><strong>Ardi Lanno</strong><small>@ardiii.lan</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/4yiiii_99" target="_blank" rel="noopener"><b>05</b><span><strong>Ayi Septian Ramadhan</strong><small>@4yiiii_99</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/cntka__19" target="_blank" rel="noopener"><b>06</b><span><strong>Cantika Aprilia</strong><small>@cntka__19</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/d.vvitaaa" target="_blank" rel="noopener"><b>07</b><span><strong>Devita Khairunnisa</strong><small>@d.vvitaaa</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/vexror_1" target="_blank" rel="noopener"><b>08</b><span><strong>Dionisius Bhisma P.</strong><small>@vexror_1</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/ell.myraa_" target="_blank" rel="noopener"><b>09</b><span><strong>Elmira Khairunnisa</strong><small>@ell.myraa_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/fahrii.ahmadd" target="_blank" rel="noopener"><b>10</b><span><strong>Fahri Ahmad Maulana</strong><small>@fahrii.ahmadd</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/fkwdy_" target="_blank" rel="noopener"><b>11</b><span><strong>Fika Widiya Asri</strong><small>@fkwdy_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/ginsazh" target="_blank" rel="noopener"><b>12</b><span><strong>Galuh Intan Sari Azizzah</strong><small>@ginsazh</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/ghieffar_" target="_blank" rel="noopener"><b>13</b><span><strong>Ghiffari</strong><small>@ghieffar_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/38alfauzii._" target="_blank" rel="noopener"><b>14</b><span><strong>Ilyas Alfauzi</strong><small>@38alfauzii._</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/iizmaw" target="_blank" rel="noopener"><b>15</b><span><strong>Izma Tria Febyanthi</strong><small>@iizmaw</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/fa_ddllh" target="_blank" rel="noopener"><b>16</b><span><strong>Khomisatun Nurul Fadillah</strong><small>@fa_ddllh</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/latfiskndarr_" target="_blank" rel="noopener"><b>17</b><span><strong>Latif Iskandar</strong><small>@latfiskndarr_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/_mauraputriii" target="_blank" rel="noopener"><b>18</b><span><strong>Maura Putri Aprilianti</strong><small>@_mauraputriii</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/gunk_stopitay" target="_blank" rel="noopener"><b>19</b><span><strong>Muhammad Agung Laksana</strong><small>@gunk_stopitay</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/py0owii" target="_blank" rel="noopener"><b>20</b><span><strong>Muhammad Sendy Saefulloh</strong><small>@py0owii</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/_nn4dddddd" target="_blank" rel="noopener"><b>21</b><span><strong>Nadhifah Salsabila Sudrajat Putri</strong><small>@_nn4dddddd</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/nvldwgnpryg" target="_blank" rel="noopener"><b>22</b><span><strong>Nauval Dwiguna Prayoga</strong><small>@nvldwgnpryg</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/novaramdini26" target="_blank" rel="noopener"><b>23</b><span><strong>Nova Ramdini</strong><small>@novaramdini26</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/_perra8" target="_blank" rel="noopener"><b>24</b><span><strong>Pera Aulya</strong><small>@_perra8</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/rafi.alfahrezi.020608" target="_blank" rel="noopener"><b>25</b><span><strong>Raden Rafi Alfahrezi</strong><small>@rafi.alfahrezi.020608</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/potrebirey" target="_blank" rel="noopener"><b>26</b><span><strong>Rayna Aurelya</strong><small>@potrebirey</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/rvaannn._" target="_blank" rel="noopener"><b>27</b><span><strong>Revan Nur Agusti</strong><small>@rvaannn._</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/rika.rhmaa_" target="_blank" rel="noopener"><b>28</b><span><strong>Rika Rahmawati</strong><small>@rika.rhmaa_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/bdnrlv_" target="_blank" rel="noopener"><b>29</b><span><strong>Rosdiana</strong><small>@bdnrlv_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/bangsndi" target="_blank" rel="noopener"><b>30</b><span><strong>Sendi Kusmana</strong><small>@bangsndi</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/andinnnvv_" target="_blank" rel="noopener"><b>31</b><span><strong>Sri Rejeki Suwandini</strong><small>@andinnnvv_</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/tiaraoctv" target="_blank" rel="noopener"><b>32</b><span><strong>Tiara Octaviani</strong><small>@tiaraoctv</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/luxcy_vrn" target="_blank" rel="noopener"><b>33</b><span><strong>Virana Deninda</strong><small>@luxcy_vrn</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+              <li data-cari="Anggota Kelas"><div><b>34</b><span><strong>Zaskia Fitri Ramadhani</strong></span></div></li>
+              <li data-cari="Anggota Kelas"><a href="https://www.instagram.com/olive_oil_code404" target="_blank" rel="noopener"><b>35</b><span><strong>Zidan Fauzi Saputra</strong><small>@olive_oil_code404</small></span><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+            </ol>
+            <button class="tombol garis" id="semua-anggota" aria-expanded="false" aria-controls="anggota">Lihat Semua Anggota</button>
+          </div>
+        </div>
+
+        <div class="wadah dua">
+          <div class="panel">
+            <h3 class="label">Jadwal Rutin</h3>
+            <dl class="daftar">
+            <div data-cari="Jadwal Rutin"><dt>Masuk Sekolah</dt><dd>Pukul 06.30 WIB</dd></div>
+            <div data-cari="Jadwal Rutin"><dt>Piket Kelas</dt><dd>Senin - Jumat</dd></div>
+            <div data-cari="Jadwal Rutin"><dt>Pelajaran DKV/Jurusan</dt><dd>Senin, Kamis &amp; Jumat</dd></div>
+            </dl>
+            <a class="tombol garis" href="jadwal.html">Jadwal Pelajaran</a>
+          </div>
+          <div class="panel">
+            <h3 class="label">Guru Pengajar</h3>
+            <dl>
+              <div class="wali" data-cari="Guru Pengajar"><i class="fas fa-chalkboard-user" aria-hidden="true"></i><div><dt>Wali Kelas</dt><dd>Krisna Wilantara, S.Kom.</dd></div></div>
+            </dl>
+            <dl class="guru">
+              <div data-cari="Guru Pengajar"><dt>KK-DKV</dt><dd>Deny Priandana, S.Kom., Gr.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>MP-KK</dt><dd>Krisna Wilantara, S.Kom.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>Matematika</dt><dd>Tito Sukamto, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>Bahasa Indonesia</dt><dd>Abdul Fatah, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>Bahasa Inggris</dt><dd>Hj. Tanti Adrianti, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>Bahasa Sunda</dt><dd>Tatang Triana, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>KIK</dt><dd>Iman Firmansyah, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>PPKN</dt><dd>Rendy Nurendy Suhendi, S.Pd.</dd></div>
+              <div data-cari="Guru Pengajar"><dt>PABP</dt><dd>Yuyu Yuningsih, S.Pd.I.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pengumuman -->
+      <section class="bagian" id="pengumuman">
+        <div class="wadah">
+          <div class="pembuka">
+            <h2>Pengumuman Terkini</h2>
+            <p>Berita dan informasi penting untuk kelas XII DKV 2</p>
+          </div>
+          <div class="umum">
+          <article data-cari="Pengumuman">
+            <header><i class="fas fa-bullhorn" aria-hidden="true"></i><span>2 hari lalu</span></header>
+            <h3>Kenaikan Kelas</h3>
+            <p>Semua Kelas XI DKV 2 telah dinyatakan naik kelas ke kelas XII DKV 2. Selamat kepada semua siswa! Persiapkan diri untuk tahun ajaran baru dengan semangat yang baru.</p>
+          </article>
+          <article data-cari="Pengumuman">
+            <header><i class="fas fa-triangle-exclamation" aria-hidden="true"></i><span>1 minggu lalu</span></header>
+            <h3>Raport</h3>
+            <p>Silahkan semua siswa untuk bisa dicek kembali nilai raport semester genap. Jika ada kesalahan atau pertanyaan, segera lapor ke wali kelas masing-masing.</p>
+          </article>
+          <article data-cari="Pengumuman">
+            <header><i class="fas fa-calendar-check" aria-hidden="true"></i><span>2 minggu lalu</span></header>
+            <h3>Perihal Waktu Masuk Sekolah</h3>
+            <p>Semua siswa diharapkan untuk masuk sekolah tepat waktu, yaitu pukul 06.30 WIB. Keterlambatan akan dikenakan sanksi sesuai dengan peraturan sekolah. Mohon kerjasamanya untuk disiplin waktu.</p>
+          </article>
+          </div>
+          <div class="tengah"><button class="tombol garis" id="semua-pengumuman" aria-expanded="false">Lihat Semua Pengumuman</button></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Galeri roda -->
+    <section class="galeri" id="galeri">
+      <div class="galeri-panel">
+        <h2><span class="label">Galeri Foto Kelas</span></h2>
+        <p>Dokumentasi Kegiatan, Dan Belajar Mengajar XII DKV 2</p>
+
+        <!-- Daftar foto roda. Tambah foto = tambah satu <li>. -->
+        <ul id="data-galeri" hidden>
+          <li data-cari="Galeri" data-kecil="assets/web/lomba-masak.webp" data-besar="assets/Make%20Up.jpg" data-tanggal="20 Juni 2025">Kelas X DKV 2 Memenangkan Juara 3 Lomba Masak</li>
+          <li data-cari="Galeri" data-kecil="assets/web/lomba-free-fire.webp" data-besar="assets/epep.jpg" data-tanggal="20 Juni 2025">Kelas X DKV 2 Memenangkan Juara 1 Lomba Free Fire</li>
+          <li data-cari="Galeri" data-kecil="assets/web/lomba-pionering.webp" data-besar="assets/Pramuka.jpg" data-tanggal="15 Desember 2024">Kelas X DKV 2 Memenangkan Juara 1 Lomba Pionnering</li>
+          <li data-cari="Galeri" data-kecil="assets/web/futsal-expo.webp" data-besar="assets/Main%20bola.jpg" data-tanggal="20 Juni 2025">Lomba Futsal Expo</li>
+          <li data-cari="Galeri" data-kecil="assets/web/hardiknas.webp" data-besar="assets/Hardiknas.jpg" data-tanggal="2 Mei 2025">Hardiknas 2025</li>
+          <li data-cari="Galeri" data-kecil="assets/web/memories.webp" data-besar="assets/Memories.jpg" data-tanggal="18 Maret 2025">Proyek Desain Grafis</li>
+          <li data-cari="Galeri" data-kecil="assets/web/maulid-nabi.webp" data-besar="assets/Maulid%20nabi.jpg" data-tanggal="25 September 2024">Kelas X DKV 2 Juara 1 Lomba Pidato &amp; Juara 3 Lomba Kaligrafi</li>
+        </ul>
+
+        <div class="roda">
+          <div class="lencana kiri"><img src="assets/logo/dkv.webp" alt="Logo DKV" width="400" height="171"></div>
+          <div class="lencana kanan" aria-live="polite"><span class="sr">Foto ke</span><div id="hitung"><b>1</b><small>/7</small></div></div>
+          <div class="roda-alas"></div>
+          <svg class="roda-putar" viewBox="-500 -500 1000 1000" aria-hidden="true"></svg>
+          <button class="roda-kartu" aria-label="Perbesar foto">
+            <img src="assets/web/lomba-masak.webp" alt="">
+            <span class="perbesar"><i class="fas fa-expand" aria-hidden="true"></i></span>
+            <span class="roda-ket"><strong>Kelas X DKV 2 Memenangkan Juara 3 Lomba Masak</strong><span>20 Juni 2025</span></span>
+          </button>
+          <svg class="roda-depan" viewBox="-500 -500 1000 1000" aria-hidden="true">
+            <defs><linearGradient id="cincin" x1="0" x2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".5" stop-color="#ff1f4e"/><stop offset="1" stop-color="#ff8a1f"/></linearGradient><path id="busur" d="M-178 0A178 178 0 0 1 178 0"/></defs>
+            <circle r="216" fill="#1a1005"/>
+            <circle r="188" fill="none" stroke="url(#cincin)" stroke-width="54"/>
+            <circle r="216" fill="none" stroke="#f0a22e" stroke-width="2"/>
+            <path d="M-16 -128L-9 -160H9L16 -128Z" fill="#fb1440"/>
+            <text text-anchor="middle"><textPath href="#busur" startOffset="50%">XII DKV 2 • SMKN 3 KUNINGAN</textPath></text>
+          </svg>
+          <button class="roda-nav kiri" aria-label="Foto sebelumnya"><i class="fas fa-chevron-left"></i></button>
+          <button class="roda-nav kanan" aria-label="Foto berikutnya"><i class="fas fa-chevron-right"></i></button>
+          <a class="roda-pusat" href="galeri.html">Lihat Galeri Lengkap</a>
+        </div>
+      </div>
     </section>
+    <div class="laser"></div>
 
-    <!-- Announcements -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center">
-                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Pengumuman Terkini
-                </h2>
-                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
-                    Berita dan informasi penting untuk kelas XI DKV 2
-                </p>
-            </div>
-
-            <div class="mt-12 space-y-6">
-                <!-- Announcement 1 -->
-                <div class="card-hover bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-start">
-                            <div class="flex-shrink-0 bg-blue-100 rounded-md p-3">
-                                <i class="fas fa-bullhorn text-blue-600"></i>
-                            </div>
-                            <div class="ml-4">
-                                <div class="flex items-center justify-between">
-                                    <h3 class="text-lg font-medium text-gray-900">Kenaikan Kelas</h3>
-                                    <span class="text-xs text-gray-500 ml-2">2 hari lalu</span>
-                                </div>
-                                <p class="mt-2 text-gray-600">
-                                    Semua Kelas X DKV 2 Telah dinyatakan Naik kelas ke kelas XI DKV 2. Selamat kepada semua siswa! Persiapkan diri untuk tahun ajaran baru dengan semangat yang baru.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Announcement 2 -->
-                <div class="card-hover bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-start">
-                            <div class="flex-shrink-0 bg-yellow-100 rounded-md p-3">
-                                <i class="fas fa-exclamation-triangle text-yellow-600"></i>
-                            </div>
-                            <div class="ml-4">
-                                <div class="flex items-center justify-between">
-                                    <h3 class="text-lg font-medium text-gray-900">Raport</h3>
-                                    <span class="text-xs text-gray-500 ml-2">1 minggu lalu</span>
-                                </div>
-                                <p class="mt-2 text-gray-600">
-                                   Silahkan semua siswa untuk bisa dicek kembali nilai raport semester genap. Jika ada kesalahan atau pertanyaan, segera lapor ke wali kelas masing-masing.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Announcement 3 -->
-                <div class="card-hover bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                    <div class="p-6">
-                        <div class="flex items-start">
-                            <div class="flex-shrink-0 bg-green-100 rounded-md p-3">
-                                <i class="fas fa-calendar-check text-green-600"></i>
-                            </div>
-                            <div class="ml-4">
-                                <div class="flex items-center justify-between">
-                                    <h3 class="text-lg font-medium text-gray-900">Perihal Waktu Masuk Sekolah</h3>
-                                    <span class="text-xs text-gray-500 ml-2">2 minggu lalu</span>
-                                </div>
-                                <p class="mt-2 text-gray-600">
-                                    Semua siswa diharapkan untuk masuk sekolah tepat waktu, yaitu pukul 06.30 WIB. Keterlambatan akan dikenakan sanksi sesuai dengan peraturan sekolah. Mohon kerjasamanya untuk disiplin waktu.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-8 text-center">
-                <button class="px-6 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
-                    Lihat Semua Pengumuman
-                </button>
-            </div>
+    <!-- Karya siswa -->
+    <section class="bagian karya-bagian" id="karya">
+      <div class="wadah">
+        <div class="pembuka">
+          <h2>Karya Siswa Terbaik</h2>
+          <p>Hasil karya kreatif siswa XII DKV 2</p>
         </div>
+        <div class="karya">
+          <article data-cari="Karya Siswa">
+            <button class="poster" data-foto="assets/Ardi.jpg" data-grup="karya" data-ket="&quot;STOP BULLYING&quot; oleh Ardi Lanno" aria-label="Perbesar poster &quot;STOP BULLYING&quot;"><img src="assets/web/poster-ardi.webp" alt="Poster &quot;STOP BULLYING&quot; karya Ardi Lanno" loading="lazy"></button>
+            <div>
+              <h3>&quot;STOP BULLYING&quot;</h3>
+              <p class="oleh">Oleh: Ardi Lanno</p>
+              <p>Desain poster lingkungan hidup ini dibuat menggunakan Canva dengan menggunakan ide yang menarik. Memenangkan juara kategori favorit dalam lomba poster yang diselenggarakan oleh DUTA ANTI BULLYING Kab.Kuningan, Dibawah naungan Dinas Pemuda, Olahraga, dan Pariwisata</p>
+              <span class="piala"><i class="fas fa-star" aria-hidden="true"></i>Karya Terbaik Bulan Oktober</span>
+            </div>
+          </article>
+          <article data-cari="Karya Siswa">
+            <button class="poster" data-foto="assets/Fahri.jpg" data-grup="karya" data-ket="&quot;EDUCATING THE FUTURE&quot; oleh Fahri Ahmad Maulana" aria-label="Perbesar poster &quot;EDUCATING THE FUTURE&quot;"><img src="assets/web/poster-fahri.webp" alt="Poster &quot;EDUCATING THE FUTURE&quot; karya Fahri Ahmad Maulana" loading="lazy"></button>
+            <div>
+              <h3>&quot;EDUCATING THE FUTURE&quot;</h3>
+              <p class="oleh">Oleh: Fahri Ahmad Maulana</p>
+              <p>Desain Poster ini dibuat dengan Canva dan dibantu oleh Ai untuk menghasilkan desain yang menarik. Poster ini memenangkan juara 1 dalam lomba poster yang diselenggarakan oleh Universitas Muhammadiyah Sidoarjo, dengan tema &quot;Pendidikan untuk Masa Depan&quot;.</p>
+              <span class="piala"><i class="fas fa-trophy" aria-hidden="true"></i>TOP 1</span>
+            </div>
+          </article>
+        </div>
+        <div class="tengah"><button class="tombol" id="semua-karya">Lihat Seluruh Karya</button></div>
+      </div>
     </section>
+  </main>
 
-    <!-- Photo Gallery -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center">
-                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Galeri Foto Kelas
-                </h2>
-                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
-                    Dokumentasi Kegiatan, Dan Belajar Mengajar XI DKV 2
-                </p>
-            </div>
-
-            <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                <!-- Kartu -->
-                <div class="card-hover bg-gray-50 rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                <img onclick="openModal(this.src)" class="w-full h-48 object-cover cursor-pointer" src="assets/Make Up.jpg" alt="Siswa kelas XI-DKV 2 sedang bekerja pada proyek desain di ruang komputer">
-                <div class="p-4">
-                    <h3 class="text-lg font-medium text-gray-900">Kelas X DKV 2 Memenangkan juara 3 Lomba Masak</h3>
-                    <p class="mt-2 text-gray-600">20 Juni 2025</p>
-                </div>
-                </div>
-
-                <!-- Modal untuk gambar -->
-                <div id="imageModal" class="fixed inset-0 z-50 hidden bg-black bg-opacity-80 flex items-center justify-center" onclick="closeModal()">
-                <img id="modalImage" class="max-w-4xl max-h-[90vh] rounded-lg shadow-lg" />
-                </div>
-
-                <script>
-            function openModal(src) {
-                const modal = document.getElementById('imageModal');
-                const modalImg = document.getElementById('modalImage');
-                modalImg.src = src;
-                modal.classList.remove('hidden');
-            }
-
-            function closeModal() {
-                const modal = document.getElementById('imageModal');
-                modal.classList.add('hidden');
-            }
-            </script>
-
-
-
-                <!-- Photo 2 -->
-                <div class="card-hover bg-gray-50 rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                    <img onclick="openModal(this.src)" class="w-full h-48 object-cover cursor-pointer" src="assets/epep.jpg" alt="Siswa kelas XI-DKV 2 sedang bekerja pada proyek desain di ruang komputer">
-                    <div class="p-4">
-                        <h3 class="text-lg font-medium text-gray-900">Kelas X DKV 2 Memenangkan Juara 1 lomba Free Fire </h3>
-                        <p class="mt-2 text-gray-600">20 Juni 2025</p>
-                    </div>
-                </div>
-
-                <!-- Photo 3 -->
-                <div class="card-hover bg-gray-50 rounded-lg shadow-sm overflow-hidden transition-all duration-300">
-                    <img onclick="openModal(this.src)" class="w-full h-48 object-cover cursor-pointer" src="assets/Pramuka.jpg" alt="Siswa kelas XI-DKV 2 sedang bekerja pada proyek desain di ruang komputer">
-                    <div class="p-4">
-                        <h3 class="text-lg font-medium text-gray-900">Kelas X DKV 2 Memenangkan Juara 1 Lomba Pionnering</h3>
-                        <p class="mt-2 text-gray-600">15 Desember 2024</p>
-                    </div>
-                </div>
-
-            <a href="galeri.html">
-            <button class="px-6 py-3 border border-gray-300 text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
-                Lihat Galeri Lengkap
-            </button>
-            </a>
-            </div>
+  <!-- Footer -->
+  <div class="laser"></div>
+  <footer class="kaki">
+    <div class="wadah">
+      <div class="kaki-grid">
+        <div>
+          <a class="merek" href="#beranda"><img src="assets/logo/xii-dkv-2.webp" alt="XII DKV 2 Desain Komunikasi Visual" width="1549" height="512"></a>
+          <p>Kelas Desain Komunikasi Visual Angkatan 2024/2025 di SMK Negeri 3 Kuningan.</p>
+          <div class="sosial">
+            <a href="https://www.instagram.com/stmga_dkv2" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@dekapitwo" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@Myrepublika2" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
         </div>
-    </section>
-
-    <!-- Student Projects -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-blue-50">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center">
-                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Karya Siswa Terbaik
-                </h2>
-                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
-                    Hasil karya kreatif siswa XI-DKV 2
-                </p>
-            </div>
-
-            <div class="mt-12 space-y-8">
-                <!-- Project 1 -->
-                <div class="card-hover bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-300 md:flex">
-                    <div class="md:w-1/3">
-                        <img class="w-full h-full object-cover" src="assets/Ardi.jpg" alt="Poster Milik Ardi">
-                    </div>
-                    <div class="p-6 md:w-2/3">
-                        <h3 class="text-xl font-semibold text-gray-900">"STOP BULLYING"</h3>
-                        <p class="mt-2 font-medium text-blue-600">Oleh: Ardi Lanno</p>
-                        <p class="mt-4 text-gray-600">
-                            Desain poster lingkungan hidup ini dibuat menggunakan Canva dengan menggunakan ide yang menarik. Memenangkan juara kategori favorit dalam lomba poster yang diselenggarakan oleh DUTA ANTI BULLYING Kab.Kuningan, Dibawah naungan Dinas Pemuda, Olahraga, dan Pariwisata
-                        </p>
-                        <div class="mt-6 flex items-center">
-                            <span class="text-yellow-400 mr-2">
-                                <i class="fas fa-star"></i>
-                            </span>
-                            <span class="text-gray-500">Karya Terbaik Bulan Oktober</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="card-hover bg-white rounded-lg shadow-sm overflow-hidden transition-all duration-300 md:flex">
-                    <div class="md:w-1/3">
-                        <img class="w-full h-full object-cover" src="assets/Fahri.jpg" alt="Ai">
-                    </div>
-                    <div class="p-6 md:w-2/3">
-                        <h3 class="text-xl font-semibold text-gray-900">"EDUCATING THE FUTURE"</h3>
-                        <p class="mt-2 font-medium text-blue-600">Oleh: Fahri Ahmad Maulana</p>
-                        <p class="mt-4 text-gray-600">
-                            Desain Poster ini dibuat dengan Canva dan dibantu oleh Ai untuk menghasilkan desain yang menarik. Poster ini memenangkan juara 1 dalam lomba poster yang diselenggarakan oleh Universitas Muhammadiyah Sidoarjo, dengan tema "Pendidikan untuk Masa Depan".
-                        </p>
-                        <div class="mt-6 flex items-center">
-                            <span class="text-green-500 mr-2">
-                                <i class="fas fa-trophy"></i>
-                            </span>
-                            <span class="text-gray-500">TOP 1</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-8 text-center">
-                <button class="px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
-                    Lihat Seluruh Karya
-                </button>
-            </div>
+        <div>
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="jadwal.html">Jadwal</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="#pengumuman">Pengumuman</a></li>
+          </ul>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-800 pt-12 pb-8 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
-                <!-- School Info -->
-                <div>
-                    <div class="flex items-center">
-                         <div class="h-8 w-8 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold" style="background-image: url('assets/logo.jpg'); background-size: cover; background-position: center;"></div>
-                        <span class="ml-2 text-xl font-bold text-white">XI-DKV 2</span>
-                    </div>
-                    <p class="mt-4 text-gray-300">
-                        Kelas Desain Komunikasi Visual Angkatan 2024/2025 di SMK Negeri 3 Kuningan. 
-                    </p>
-                    <div class="mt-6 flex space-x-6">
-                        <a href="https://www.instagram.com/stmga.dkv2?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-gray-400 hover:text-white">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i class="fab fa-facebook"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i class="fab fa-youtube"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="grid grid-cols-2 gap-8 md:col-span-2 md:grid-cols-3">
-                    <div>
-                        <h3 class="text-base font-medium text-white">Navigasi</h3>
-                        <ul class="mt-4 space-y-2">
-                            <li><a href="#" class="text-gray-400 hover:text-white">Beranda</a></li>
-                            <li><a href="jadwal.html" class="text-gray-400 hover:text-white">Jadwal</a></li>
-                            <li><a href="galeri.html" class="text-gray-400 hover:text-white">Galeri</a></li>
-                            <li><a href="#" class="text-gray-400 hover:text-white">Pengumuman</a></li>
-                        </ul>
-                    </div>
-
-                    <div>
-                        <h3 class="text-base font-medium text-white">Kontak</h3>
-                        <ul class="mt-4 space-y-2">
-                            <li class="text-gray-400">SMK Negeri 3 Kuningan</li>
-                            <li class="text-gray-400">Jalan Raya Cirendang</li>
-                            <li class="text-gray-400">Kec.Cigugur, Kab.Kuningan</li>
-                            <li class="text-gray-400">Telp: (0232) 876833</li>
-                        </ul>
-                    </div>
-
-                    <div>
-                        <h3 class="text-base font-medium text-white">Kontak Utama</h3>
-                        <ul class="mt-4 space-y-2">
-                            <li class="text-gray-400">Dadi Nurhayadi, S.Pd.</li>
-
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-8 border-t border-gray-700 pt-8 md:flex md:items-center md:justify-between">
-                <div class="flex space-x-6 md:order-2">
-                    <a href="#" class="text-gray-400 hover:text-white">Kebijakan Privasi</a>
-                    <a href="#" class="text-gray-400 hover:text-white">Syarat & Ketentuan</a>
-                </div>
-                <p class="mt-8 text-gray-400 text-sm md:mt-0 md:order-1">
-                    &copy; 2025 Kelas XI-DKV 2 SMK Negeri 3 Kuningan. Semua hak cipta dilindungi.
-                </p>
-            </div>
+        <div>
+          <h3>Kontak</h3>
+          <ul>
+            <li>SMK Negeri 3 Kuningan</li>
+            <li>Jalan Raya Cirendang</li>
+            <li>Kec. Cigugur, Kab. Kuningan</li>
+            <li>Telp: (0232) 876833</li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h3>Kontak Utama</h3>
+          <ul>
+            <li>Krisna Wilantara, S.Kom.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="kaki-bawah">
+        <p>&copy; 2025 Kelas XII DKV 2 SMK Negeri 3 Kuningan. Semua hak cipta dilindungi.</p>
+        <div>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    <script>
-        // Mobile menu toggle
-        document.getElementById('mobile-menu-button').addEventListener('click', function() {
-            const menu = document.getElementById('mobile-menu');
-            menu.classList.toggle('hidden');
-        });
-
-        // Simple dark mode toggle
-        const darkModeToggle = document.createElement('button');
-        darkModeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-        darkModeToggle.className = 'fixed bottom-4 right-4 w-12 h-12 rounded-full bg-gray-800 text-white shadow-lg flex items-center justify-center z-50';
-        darkModeToggle.title = 'Toggle Dark Mode';
-        
-        darkModeToggle.addEventListener('click', function() {
-            document.body.classList.toggle('dark');
-            if (document.body.classList.contains('dark')) {
-                darkModeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-                darkModeToggle.style.backgroundColor = '#f8fafc';
-                darkModeToggle.style.color = '#1e293b';
-            } else {
-                darkModeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-                darkModeToggle.style.backgroundColor = '#1e293b';
-                darkModeToggle.style.color = '#f8fafc';
-            }
-        });
-
-        document.body.appendChild(darkModeToggle);
-    </script>
+  <script src="assets/script.js"></script>
 </body>
 </html>

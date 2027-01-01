@@ -1,63 +1,107 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-tema="gelap">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Jadwal Pelajaran | XI DKV 2</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Pelajaran | XII DKV 2</title>
+  <meta name="theme-color" content="#140b02">
+  <link rel="icon" href="assets/logo/ikon.png">
+  <script>try { document.documentElement.dataset.tema = localStorage.getItem('tema') || 'gelap'; } catch (e) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="bg-gray-50 font-sans">
+<body>
 
-  <!-- Header -->
-   <header class="bg-blue-600 py-8 text-center text-white">
-    <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
-      <h1 class="text-3xl font-bold text-gray-900">Jadwal Pelajaran XI DKV 2</h1>
-    </div>
-  </header>
-
-  <!-- Jadwal Section -->
-  <main class="py-16 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-4xl mx-auto text-center">
-      <p class="text-gray-600 text-lg mb-6">
-        Berikut adalah jadwal pelajaran kelas XI DKV 2 tahun ajaran 2025/2026. Klik gambar untuk memperbesar.
-      </p>
-
-      <!-- Gambar Jadwal Bisa Diklik -->
-      <div class="rounded-lg overflow-hidden shadow-md inline-block border border-gray-200 cursor-pointer">
-        <img src="assets/jadwal.jpg" 
-          alt="Jadwal Pelajaran XI DKV 2" 
-          class="w-full max-w-full h-auto object-contain"
-          onclick="openModal(this.src)"
-        />
+  <!-- Navigasi -->
+  <nav class="nav" aria-label="Menu utama">
+    <div class="wadah">
+      <a class="merek" href="index.html"><img src="assets/logo/xii-dkv-2-ringkas.webp" alt="XII DKV 2" width="620" height="128"></a>
+      <div class="nav-link" id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="jadwal.html" aria-current="page">Jadwal</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="index.html#pengumuman">Pengumuman</a>
       </div>
-
-      <p class="mt-4 text-sm text-gray-500">*Pastikan kamu membaca dengan teliti jadwal di atas.</p>
+      <form class="cari" action="index.html" role="search">
+        <input type="search" name="cari" placeholder="Cari info kelas" aria-label="Cari info kelas" autocomplete="off">
+        <button aria-label="Cari"><i class="fas fa-magnifying-glass"></i></button>
+      </form>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i class="fas fa-sliders"></i></button>
     </div>
+  </nav>
+  <button class="tema-btn" aria-label="Ganti mode warna"></button>
+
+  <main>
+    <header class="kepala">
+      <div class="wadah">
+        <h1>Jadwal Pelajaran XII DKV 2</h1>
+        <p>Berikut adalah jadwal pelajaran kelas XII DKV 2 tahun ajaran 2026/2027. Klik gambar untuk memperbesar.</p>
+      </div>
+    </header>
+    <div class="laser"></div>
+    <section class="bagian isi-utama halaman">
+      <div class="wadah">
+        <!-- Ganti jadwal: timpa assets/web/jadwal-xii.webp, atau ubah data-foto dan src di bawah ini -->
+        <button class="jadwal-kartu" data-foto="assets/web/jadwal-xii.webp" data-lebar data-ket="Jadwal Pelajaran XII DKV 2 tahun ajaran 2026/2027">
+          <img src="assets/web/jadwal-xii.webp" alt="Tabel jadwal pelajaran XII DKV 2 tahun ajaran 2026/2027, Senin sampai Jumat" width="1067" height="749">
+        </button>
+        <p class="catatan">*Pastikan kamu membaca dengan teliti jadwal di atas.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- Modal Gambar -->
-  <div 
-    id="imageModal" 
-    class="fixed inset-0 z-50 hidden bg-black bg-opacity-80 flex items-center justify-center"
-    onclick="closeModal()"
-  >
-    <img id="modalImage" class="max-w-4xl max-h-[90vh] rounded-lg shadow-lg" />
-  </div>
+  <!-- Footer -->
+  <div class="laser"></div>
+  <footer class="kaki">
+    <div class="wadah">
+      <div class="kaki-grid">
+        <div>
+          <a class="merek" href="index.html"><img src="assets/logo/xii-dkv-2.webp" alt="XII DKV 2 Desain Komunikasi Visual" width="1549" height="512"></a>
+          <p>Kelas Desain Komunikasi Visual Angkatan 2024/2025 di SMK Negeri 3 Kuningan.</p>
+          <div class="sosial">
+            <a href="https://www.instagram.com/stmga_dkv2" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@dekapitwo" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@Myrepublika2" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="jadwal.html">Jadwal</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="index.html#pengumuman">Pengumuman</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kontak</h3>
+          <ul>
+            <li>SMK Negeri 3 Kuningan</li>
+            <li>Jalan Raya Cirendang</li>
+            <li>Kec. Cigugur, Kab. Kuningan</li>
+            <li>Telp: (0232) 876833</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kontak Utama</h3>
+          <ul>
+            <li>Krisna Wilantara, S.Kom.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="kaki-bawah">
+        <p>&copy; 2025 Kelas XII DKV 2 SMK Negeri 3 Kuningan. Semua hak cipta dilindungi.</p>
+        <div>
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-  <!-- Script Modal -->
-  <script>
-    function openModal(src) {
-      const modal = document.getElementById('imageModal');
-      const modalImg = document.getElementById('modalImage');
-      modalImg.src = src;
-      modal.classList.remove('hidden');
-    }
-
-    function closeModal() {
-      const modal = document.getElementById('imageModal');
-      modal.classList.add('hidden');
-    }
-  </script>
+  <script src="assets/script.js"></script>
 </body>
 </html>
